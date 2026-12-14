@@ -1,0 +1,122 @@
+{
+  "title": "Journey / Curriculum",
+  "close": "Close CV",
+  "profile": "Full Stack Developer",
+  "intro": "Open to work with companies, freelance clients, product teams and creative web experiences.",
+  "available": "Available to work",
+  "location": "Zurich, Switzerland",
+  "permit": "Permit C · Cuban nationality",
+  "skills": "Skills",
+  "categories": {
+    "Frontend": "Frontend",
+    "Backend": "Backend",
+    "Databases": "Databases",
+    "Design": "Design",
+    "DevOps": "DevOps",
+    "Architecture": "Architecture"
+  },
+  "art": "Digital Art",
+  "pattern": "Design Pattern",
+  "monolith": "Monolith",
+  "services": "Services / Functions",
+  "languages": "Languages",
+  "languageList": [
+    "Spanish — Native",
+    "English — Fluent",
+    "German — Fluent",
+    "Italian — B1",
+    "French — B1"
+  ],
+  "connect": "Connect",
+  "phone": "Call",
+  "email": "Email",
+  "download": "Download CV",
+  "about": "About me",
+  "headline": "Hi, I’m Yamil Pedroso — Full Stack Developer & UI/UX Designer.",
+  "bio": "I am a Full Stack Developer with over 6 years of experience designing and building scalable, responsive, and user-centered web applications. I combine software engineering, UI/UX design, and AI-powered development tools to create innovative, efficient, and visually engaging digital experiences.",
+  "passion": "Passionate about technology, creativity, and continuous learning, I enjoy transforming complex challenges into intuitive and meaningful digital solutions.",
+  "experience": "Experience",
+  "present": "Present",
+  "education": "Education",
+  "academic": "Academic Path",
+  "recommendations": "Recommendations",
+  "quotes": "What People\nReally Say",
+  "switzerland": "Switzerland",
+  "canada": "Canada",
+  "jobs": {
+    "wwf": {
+      "role": "Frontend Developer & UI/UX Designer",
+      "company": "WWF · Zurich, Switzerland",
+      "text": "As a volunteer Full Stack Developer and UI/UX Designer at WWF Switzerland, I contribute to the digital development of the «Allianz Lebendige Gewässer» campaign, an initiative focused on protecting rivers and aquatic ecosystems.\n\nMy responsibilities include visual conceptualisation, UI/UX design, responsive web design, interactive prototyping with Figma, and web development using modern technologies.\n\nI collaborate with the project team, combining technical expertise and creative thinking to develop engaging, accessible, and user-friendly digital experiences that support environmental awareness and WWF's conservation mission."
+    },
+    "revampIt": {
+      "role": "Full Stack Developer & UI/UX Designer",
+      "company": "Revamp-it · Zurich, Switzerland",
+      "text": "As a volunteer Full Stack Developer and UI/UX Designer at Revamp-it, I contribute to the development and improvement of its web platform using modern technologies such as React, Next.js, and TypeScript.\n\nMy responsibilities include designing responsive user interfaces, developing reusable components, implementing new functionalities, integrating content management solutions, and creating interactive visual experiences.\n\nI collaborate with the project team, contributing technical and creative solutions to improve usability, functionality, and the overall user experience, while supporting Revamp-it's mission of promoting sustainability, digital inclusion, and the reuse of electronic devices."
+    },
+    "caritas": {
+      "role": "Digital Skills Support Volunteer",
+      "company": "Caritas Zürich Lernstuve Altstetten · Zurich, Switzerland",
+      "text": "As a volunteer at Caritas Lernstube, I help people develop their digital skills and gain confidence in using technology in their everyday lives. I provide personalised support with computers, smartphones, digital applications, Microsoft Office, document management, and PDF creation.\n\nI also assist participants with preparing job applications, organising their digital files, and understanding online tools and services. My goal is to promote digital inclusion, encourage independent learning, and empower people to use technology more confidently and independently."
+    },
+    "squib": {
+      "role": "Principal Frontend Developer",
+      "company": "Squib Ltd · Luzern, Switzerland",
+      "text": "Lead frontend developer in a startup environment, where I’m responsible for building and maintaining the core UI architecture. I lead the implementation of responsive, accessible, and high-performance interfaces, while collaborating closely with backend and design teams. My role also involves setting frontend standards, choosing tech stacks, and ensuring smooth user experiences across the platform."
+    },
+    "qiibee": {
+      "role": "Full Stack Developer",
+      "company": "Qiibee AG · Zug, Switzerland",
+      "text": "A Full Stack Developer focusing on authentication systems and custom configuration for Shopify-based platforms. My tasks included setting up secure user flows, integrating third-party services, and customizing storefronts through both backend logic and frontend components."
+    },
+    "mundus": {
+      "role": "Project Support Artist",
+      "company": "Mundus Vita · Zurich, Switzerland",
+      "text": "I work as a traditional oil painter supporting a company that builds foldable wooden houses for underserved communities in Africa. My role involves creating a series of sequential paintings that visually explain the different stages of the project — from construction to deployment. These works serve as a narrative tool to communicate the process in a clear and accessible way, blending artistic expression with practical storytelling."
+    },
+    "alba": {
+      "role": "Network Engineer and Code maintenance",
+      "company": "Casa del Alba Cultural · Havana, Cuba",
+      "text": "I worked as a network engineer and code maintainer, handling both infrastructure and codebase responsibilities. On the networking side, I managed configurations, optimized connectivity, and resolved issues to keep systems running smoothly. On the software side, I maintained legacy code, refactored where needed, and ensured stability and performance across deployments."
+    },
+    "unesco": {
+      "role": "Network Engineer and Code maintenance",
+      "company": "UNESCO · Havana, Cuba",
+      "text": "I worked as a network engineer and code maintainer, handling both infrastructure and codebase responsibilities. On the networking side, I managed configurations, optimized connectivity, and resolved issues to keep systems running smoothly. On the software side, I maintained legacy code, refactored where needed, and ensured stability and performance across deployments."
+    }
+  },
+  "schools": {
+    "brainnest": "Frontend Developer · Brainnest · Germany · 2023",
+    "wagon": "Full Stack Academy · Le Wagon · Zurich · 2022",
+    "constructor": "Full Stack Developer · Constructor Academy · 2020",
+    "freeCodeCamp": "NoSQL Database, MongoDB, Node.js and Express.js · freeCodeCamp · Online · 2020",
+    "udemy": "SQL Database, Python, and Data Science · Udemy · Online · 2020",
+    "havana": "Computer Science · Havana University · 2003 — 2009"
+  },
+  "testimonials": {
+    "marco": {
+      "role": "Co-Founder",
+      "text": "Yamil consistently delivers high-quality work and collaborates effectively with the entire team, always open to feedback and suggestions. His positive attitude make him a pleasure to work with. I appreciate the value and impact he brings to our project."
+    },
+    "pichler": {
+      "role": "Software Engineer",
+      "text": "Yamil is able to follow coding guidelines and produces clean code. I can always count on him to deliver code on time, and it usually needs minimal adjustments."
+    },
+    "michel": {
+      "role": "Electrician",
+      "text": "Yamil created a professional and modern website for my electrical services business. He understood my needs and translated them into a clean, visually appealing, and easy-to-navigate website. I really appreciate his attention to detail, creativity, and technical expertise. I would highly recommend his services to anyone looking to establish a professional online presence."
+    },
+    "maya": {
+      "role": "Translator & Linguist",
+      "text": "Working with Yamil was a wonderful experience. His ability to combine creativity, functionality, and attention to detail made a real difference. I'm very happy with the result and would gladly recommend his work."
+    },
+    "sonder": {
+      "role": "Product Designer",
+      "text": "Yamil quickly turns my designs into code and everything works as expected, he makes sure the design looks just right and functions well, we work well together, and he always understands what I want, if something doesn’t work, he finds a way to fix it without complicating things"
+    },
+    "claudia": {
+      "role": "Therapist",
+      "text": "Yamil was always available to help and got in touch promptly to address my requests. His technical and design support was excellent. I really like the finished website. The design is exactly what I had in mind. I’m happy to recommend Yamil to anyone looking to create a new website."
+    }
+  }
+}

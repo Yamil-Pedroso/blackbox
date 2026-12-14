@@ -107,6 +107,10 @@ import uiux_en from "./locales/en/uiux.json";
 import uiux_es from "./locales/es/uiux.json";
 import uiux_de from "./locales/de/uiux.json";
 
+import journey_en from "./locales/en/journey.json";
+import journey_es from "./locales/es/journey.json";
+import journey_de from "./locales/de/journey.json";
+
 // Full stack projects data
 import fullStackData_en from "./locales/en/fs-web-projects/data.json";
 import fullStackData_es from "./locales/es/fs-web-projects/data.json";
@@ -140,6 +144,7 @@ i18n
         bookingPlatform: booking_platform_en,
         uiux: uiux_en,
         fullStackProjects: fullStackData_en,
+        journey: journey_en,
       },
       es: {
         topNavbar: esTopNavbar,
@@ -164,6 +169,7 @@ i18n
         bookingPlatform: booking_platform_es,
         uiux: uiux_es,
         fullStackProjects: fullStackData_es,
+        journey: journey_es,
       },
       de: {
         topNavbar: deTopNavbar,
@@ -188,6 +194,7 @@ i18n
         bookingPlatform: booking_platform_de,
         uiux: uiux_de,
         fullStackProjects: fullStackData_de,
+        journey: journey_de,
       },
     },
     defaultNS: "main",

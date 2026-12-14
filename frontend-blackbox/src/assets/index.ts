@@ -26,6 +26,9 @@ import uiux_3 from "./images/ui-ux/uiux-03.png";
 import uiux_4 from "./images/ui-ux/uiux-04.png";
 
 // Experience
+import wwf from "./images/experience/wwf_logo.svg.webp";
+import revampIt from "./images/experience/revamp-it.png";
+import lernstuben from "./images/experience/lernstuben.svg";
 import experience_1 from "./images/experience/squib.png";
 import experience_2 from "./images/experience/qiibee.png";
 import experience_3 from "./images/experience/mundus.png";
@@ -45,6 +48,8 @@ import testimonial_1 from "./images/tesmonial-avatars/avatar_1.jpg";
 import testimonial_2 from "./images/tesmonial-avatars/avatar_2.jpg";
 import testimonial_3 from "./images/tesmonial-avatars/avatar_3.jpg";
 import testimonial_4 from "./images/tesmonial-avatars/avatar_4.jpg";
+import testimonial_5 from "./images/tesmonial-avatars/avatar_5.jpg";
+import testimonial_6 from "./images/tesmonial-avatars/avatar_6.jpg";
 
 interface IAssets {
   [key: string]: string;
@@ -71,6 +76,9 @@ const assets: IAssets = {
   uiux_2,
   uiux_3,
   uiux_4,
+  wwf,
+  revampIt,
+  lernstuben,
   experience_1,
   experience_2,
   experience_3,
@@ -86,6 +94,8 @@ const assets: IAssets = {
   testimonial_2,
   testimonial_3,
   testimonial_4,
+  testimonial_5,
+  testimonial_6,
 };
 
 export default assets;

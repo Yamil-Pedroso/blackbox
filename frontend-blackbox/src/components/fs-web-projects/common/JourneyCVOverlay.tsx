@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 import assets from "@/assets";
@@ -49,138 +50,131 @@ const skills = {
 
 const experience = [
   {
-    role: "Principal Frontend Developer",
-    company: "Squib Ltd · Luzern, Switzerland",
-    date: "2022 — 2025",
-    text: "Currently working as the lead frontend developer in a startup environment, where I’m responsible for building and maintaining the core UI architecture. I lead the implementation of responsive, accessible, and high-performance interfaces, while collaborating closely with backend and design teams. My role also involves setting frontend standards, choosing tech stacks, and ensuring smooth user experiences across the platform.",
+    id: "wwf",
+    image: assets.wwf,
+    color: "#ffffff",
+    date: "2026",
+    current: true,
+  },
+  {
+    id: "revampIt",
+    image: assets.revampIt,
+    color: "#ffffff",
+    date: "2026",
+    current: true,
+  },
+  {
+    id: "caritas",
+    image: assets.lernstuben,
+    color: "#ffffff",
+    date: "2026",
+    current: true,
+  },
+  {
+    id: "squib",
     image: assets.experience_1,
     color: "#ccccff",
+    date: "2022 — 2025",
   },
-
+  { id: "qiibee", image: assets.experience_2, color: "#fde6fb", date: "2021" },
+  { id: "mundus", image: assets.experience_3, color: "#d3e5d1", date: "2018" },
   {
-    role: "Full Stack Developer",
-    company: "Qiibee AG · Zug, Switzerland",
-    date: "Since 2021",
-    text: "A Full Stack Developer focusing on authentication systems and custom configuration for Shopify-based platforms. My tasks included setting up secure user flows, integrating third-party services, and customizing storefronts through both backend logic and frontend components.",
-    image: assets.experience_2,
-    color: "#fde6fb",
-  },
-
-  {
-    role: "Project Support Artist",
-    company: "Mundus Vita · Zurich, Switzerland",
-    date: "2018",
-    text: "I work as a traditional oil painter supporting a company that builds foldable wooden houses for underserved communities in Africa. My role involves creating a series of sequential paintings that visually explain the different stages of the project — from construction to deployment. These works serve as a narrative tool to communicate the process in a clear and accessible way, blending artistic expression with practical storytelling.",
-    image: assets.experience_3,
-    color: "#d3e5d1",
-  },
-
-  {
-    role: "Network Engineer and Code mantenance",
-    company: "Casa del Alba Cultural · Havana, Cuba",
-    date: "2014 — 2016",
-    text: "I worked as a network engineer and code maintainer, handling both infrastructure and codebase responsibilities. On the networking side, I managed configurations, optimized connectivity, and resolved issues to keep systems running smoothly. On the software side, I maintained legacy code, refactored where needed, and ensured stability and performance across deployments.",
+    id: "alba",
     image: assets.experience_4,
     color: "#fff2f5",
+    date: "2014 — 2016",
   },
   {
-    role: "Network Engineer and Code mantenance",
-    company: "UNESCO · Havana, Cuba",
-    date: "2009 — 2010",
-    text: "I worked as a network engineer and code maintainer, handling both infrastructure and codebase responsibilities. On the networking side, I managed configurations, optimized connectivity, and resolved issues to keep systems running smoothly. On the software side, I maintained legacy code, refactored where needed, and ensured stability and performance across deployments.",
+    id: "unesco",
     image: assets.experience_5,
     color: "#f8e6ce",
+    date: "2009 — 2010",
   },
 ];
 
 const education = [
-  {
-    name: "Frontend Developer · Brainnest · Germany · 2023",
-    image: assets.education_1,
-  },
-  {
-    name: "Full Stack Academy · Le Wagon · Zurich · 2022",
-    image: assets.education_2,
-  },
-  {
-    name: "Full Stack Developer · Constructor Academy · 2020",
-    image: assets.education_3,
-  },
-  {
-    name: "NoSQL Database, MongoDB, Node.js and Express.js · freeCodeCamp · Online · 2020",
-    image: assets.education_4,
-  },
-  {
-    name: "SQL Database, Python, and Data Science · Udemy · Online · 2020",
-    image: assets.education_5,
-  },
-  {
-    name: "Computer Science · Havana University · 2003 — 2009",
-    image: assets.education_6,
-  },
+  { id: "brainnest", image: assets.education_1 },
+  { id: "wagon", image: assets.education_2 },
+  { id: "constructor", image: assets.education_3 },
+  { id: "freeCodeCamp", image: assets.education_4 },
+  { id: "udemy", image: assets.education_5 },
+  { id: "havana", image: assets.education_6 },
 ];
 
 const recommendations = [
   {
+    id: "marco",
     name: "Marco Eichenberger",
-    role: "Co-Founder",
-    text: "Yamil consistently delivers high-quality work and collaborates effectively with the entire team, always open to feedback and suggestions. His positive attitude make him a pleasure to work with. I appreciate the value and impact he brings to our project.",
     image: assets.testimonial_1,
+    country: "switzerland",
   },
-
   {
+    id: "pichler",
     name: "Pascal Pichler",
-    role: "Software Engineer",
-    text: "Yamil is able to follow coding guidelines and produces clean code. I can always count on him to deliver code on time, and it usually needs minimal adjustments.",
     image: assets.testimonial_2,
+    country: "switzerland",
   },
-
   {
-    name: "Pascal Sonder",
-    role: "Product Designer",
-    text: "Yamil quickly turns my designs into code and everything works as expected, he makes sure the design looks just right and functions well, we work well together, and he always understands what I want, if something doesn’t work, he finds a way to fix it without complicating things",
+    id: "michel",
+    name: "Michel Pedroso",
     image: assets.testimonial_3,
+    country: "canada",
   },
-
   {
-    name: "Claudia Calderone",
-    role: "Therapeutin",
-    text: "Yamil war für meine Anliegen immer verfügbar und hat zeitnah den Kontakt gehalten um meine Anliegen zu bearbeiten, seine technische und Gestalterische Unterstützung war sehr gut. Das Endprodukt der Website, der gestalterische Auftritt gefällt mir und entspricht genau dem was ich mir vorgestellt habe. Gerne empfehle ich Yamil zum erstellen einer neuen Website weiter.",
+    id: "maya",
+    name: "Maya Worth",
     image: assets.testimonial_4,
+    country: "canada",
   },
-];
-
-const languages = [
-  { name: "Spanish", level: "Native" },
-  { name: "English", level: "Fluent" },
-  { name: "German", level: "B1+" },
-  { name: "Italian", level: "B1" },
-  { name: "French", level: "B1" },
+  {
+    id: "sonder",
+    name: "Pascal Sonder",
+    image: assets.testimonial_5,
+    country: "switzerland",
+  },
+  {
+    id: "claudia",
+    name: "Claudia Calderone",
+    image: assets.testimonial_6,
+    country: "switzerland",
+  },
 ];
 
 const socialLinks = [
   {
+    label: "LinkedIn",
     name: <FaLinkedin />,
     url: "https://www.linkedin.com/in/yamil-pedroso/",
   },
 
   {
+    label: "GitHub",
     name: <FaGithub />,
     url: "https://github.com/Yamil-Pedroso",
   },
 
   {
+    label: "email",
     name: <BiLogoGmail />,
     url: "https://mail.google.com/mail/?view=cm&fs=1&to=yamilpedroso@gmail.com",
   },
 
   {
+    label: "phone",
     name: <FaMobile />,
     url: "tel:+41795326519",
   },
 ];
 
 const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
+  const { t } = useTranslation("journey");
+  const languages = t("languageList", { returnObjects: true }) as string[];
+  const skillLabels: Record<string, string> = {
+    "Digital Art": t("art"),
+    "Design Pattern": t("pattern"),
+    Monolith: t("monolith"),
+    "Serv/Func": t("services"),
+  };
   const [expandedExperience, setExpandedExperience] = useState<number | null>(
     0,
   );
@@ -216,7 +210,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
           >
             <div>
               <p className="text-[10px] uppercase tracking-[0.35em] text-green">
-                Journey / Curriculum
+                {t("title")}
               </p>
 
               <h2 className="mt-1 font-geist text-2xl text-white">
@@ -225,6 +219,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
             </div>
 
             <button
+              aria-label={t("close")}
               onClick={() => setOpen(false)}
               className="
                 grid h-10 w-10 place-items-center
@@ -242,10 +237,10 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
 
           <div
             className="
-              mx-auto grid max-w-7xl gap-6
+              mx-auto grid max-w-7xl [overflow-wrap:anywhere] gap-6
               px-6 py-8
 
-              lg:grid-cols-[300px_1fr]
+              lg:grid-cols-[300px_minmax(0,1fr)]
             "
           >
             <aside className="space-y-5">
@@ -253,37 +248,34 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                 <div className="mb-4 h-56 overflow-hidden bg-neutral-800">
                   <img
                     src={assets.avatar}
-                    alt="avatar"
+                    alt="Yamil Pedroso"
                     className="h-full w-full object-cover"
                   />
                 </div>
 
                 <h3 className="font-geist text-xl text-white">
-                  Full Stack Developer
+                  {t("profile")}
                 </h3>
 
-                <p className="mt-3 text-sm leading-relaxed">
-                  Open to work with companies, freelance clients, product teams
-                  and creative web experiences.
-                </p>
+                <p className="mt-3 text-sm leading-relaxed">{t("intro")}</p>
 
                 <div className="mt-5 space-y-2 text-xs">
-                  <p className="text-green">● Available to work</p>
+                  <p className="text-green">● {t("available")}</p>
 
-                  <p>Zurich, Switzerland</p>
+                  <p>{t("location")}</p>
 
-                  <p>Permit C · Cuban nationality</p>
+                  <p>{t("permit")}</p>
                 </div>
               </div>
 
               <div className="border border-neutral-800 bg-secondary-bg p-4">
                 <h4 className="mb-5 text-xs uppercase tracking-[0.25em] text-green">
-                  ● Skills
+                  ● {t("skills")}
                 </h4>
 
                 <div className="space-y-5">
                   {Object.entries(skills).map(([category, items]) => (
-                    <div key={category}>
+                    <div key={t(`categories.${category}`)}>
                       <p className="mb-2 font-geist text-sm text-white">
                         {category}
                       </p>
@@ -291,7 +283,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                       <div className="flex flex-wrap gap-2">
                         {items.map((skill) => (
                           <span
-                            key={skill}
+                            key={skillLabels[skill] ?? skill}
                             className="
                 border border-green/20
                 bg-green/10
@@ -311,14 +303,12 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
 
               <div className="border border-neutral-800 bg-secondary-bg p-4">
                 <h4 className="mb-4 text-xs uppercase tracking-[0.25em] text-green">
-                  ● Languages
+                  ● {t("languages")}
                 </h4>
 
                 <div className="space-y-2 text-sm">
                   {languages.map((lang) => (
-                    <p key={lang.name}>
-                      {lang.name} — {lang.level}
-                    </p>
+                    <p key={lang}>{lang}</p>
                   ))}
                 </div>
               </div>
@@ -328,7 +318,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                   <span className="h-2 w-2 rounded-full bg-green" />
 
                   <h4 className="text-[11px] uppercase tracking-[0.25em] text-green">
-                    Connect
+                    {t("connect")}
                   </h4>
                 </div>
 
@@ -337,6 +327,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                     <a
                       key={link.url}
                       href={link.url}
+                      aria-label={t(link.label, { defaultValue: link.label })}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="
@@ -358,12 +349,12 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
 
               <div className="border border-neutral-800 bg-secondary-bg p-4">
                 <p className="mb-3 text-xs uppercase tracking-[0.25em] text-green">
-                  ● Download CV
+                  ● {t("download")}
                 </p>
 
                 <div className="flex gap-3">
                   <a
-                    href="/docs/CVs/Yamil_Pedroso_CV_DE_2026.pdf"
+                    href="/docs/CVs/Yamil_Pedroso_CV_EN_2026.pdf"
                     download
                     className="
         flex items-center gap-2
@@ -382,7 +373,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                   </a>
 
                   <a
-                    href="/docs/CVs/Yamil_Pedroso_CV_EN_2026.pdf"
+                    href="/docs/CVs/Yamil_Pedroso_CV_DE_2026.pdf"
                     download
                     className="
         flex items-center gap-2
@@ -406,17 +397,19 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
             <main className="space-y-6">
               <section className="border border-neutral-800 bg-secondary-bg p-5">
                 <p className="mb-3 text-xs uppercase tracking-[0.25em] text-green">
-                  About me
+                  {t("about")}
                 </p>
 
                 <h1 className="font-geist text-3xl text-white">
-                  Hi, I’m Yamil Pedroso — Full Stack Developer.
+                  {t("headline")}
                 </h1>
 
                 <p className="mt-4 max-w-3xl text-sm leading-relaxed">
-                  I am a Full Stack Developer with over 5 years of experience
-                  designing and building scalable, responsive and user-centered
-                  web applications.
+                  {t("bio")}
+                </p>
+
+                <p className="mt-4 max-w-3xl text-sm leading-relaxed">
+                  {t("passion")}
                 </p>
               </section>
 
@@ -424,12 +417,12 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
 
               <section className="grid gap-4">
                 <p className="text-xs uppercase tracking-[0.25em] text-green">
-                  Experience
+                  {t("experience")}
                 </p>
 
                 {experience.map((item, index) => (
                   <motion.article
-                    key={item.role}
+                    key={item.id}
                     initial={false}
                     className="
                       overflow-hidden
@@ -462,7 +455,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                       >
                         <img
                           src={item.image}
-                          alt={item.role}
+                          alt={t(`jobs.${item.id}.role`)}
                           className="h-full w-full object-contain"
                         />
                       </div>
@@ -478,14 +471,17 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                         >
                           <div>
                             <h3 className="font-geist text-lg text-white">
-                              {item.role}
+                              {t(`jobs.${item.id}.role`)}
                             </h3>
 
-                            <p className="text-xs text-green">{item.company}</p>
+                            <p className="text-xs text-green">
+                              {t(`jobs.${item.id}.company`)}
+                            </p>
                           </div>
 
                           <span className="text-[10px] uppercase tracking-[0.12em] text-secondary">
                             {item.date}
+                            {item.current && ` — ${t("present")}`}
                           </span>
                         </div>
                       </div>
@@ -513,8 +509,8 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                           className="overflow-hidden"
                         >
                           <div className="border-t border-neutral-800 px-4 pb-5 pt-4">
-                            <p className="text-sm leading-relaxed text-secondary">
-                              {item.text}
+                            <p className="whitespace-pre-line text-sm leading-relaxed text-secondary">
+                              {t(`jobs.${item.id}.text`)}
                             </p>
                           </div>
                         </motion.div>
@@ -527,11 +523,11 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
               <section className="border border-neutral-800 bg-secondary-bg p-5">
                 <div className="mb-6">
                   <p className="text-xs uppercase tracking-[0.25em] text-green">
-                    ● Education
+                    ● {t("education")}
                   </p>
 
                   <h2 className="mt-2 font-geist text-2xl text-white">
-                    Academic Path
+                    {t("academic")}
                   </h2>
                 </div>
 
@@ -540,7 +536,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
 
                   {education.map((edu, index) => (
                     <motion.article
-                      key={edu.name}
+                      key={edu.id}
                       whileHover={{ x: 4 }}
                       transition={{ duration: 0.25 }}
                       className="
@@ -564,7 +560,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                       >
                         <img
                           src={edu.image}
-                          alt={edu.name}
+                          alt={t(`schools.${edu.id}`)}
                           className="h-full w-full rounded-full object-cover"
                         />
                       </div>
@@ -579,7 +575,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                         </div>
 
                         <p className="mt-2 text-sm leading-relaxed text-secondary">
-                          {edu.name}
+                          {t(`schools.${edu.id}`)}
                         </p>
                       </div>
                     </motion.article>
@@ -592,13 +588,11 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
               <section className="border border-neutral-800 bg-secondary-bg p-5">
                 <div className="mb-6">
                   <p className="text-xs uppercase tracking-[0.25em] text-green">
-                    ● Recommendations
+                    ● {t("recommendations")}
                   </p>
 
-                  <h2 className="mt-2 font-geist text-3xl leading-none text-white">
-                    What People
-                    <br />
-                    Really Say
+                  <h2 className="mt-2 font-geist text-3xl leading-none whitespace-pre-line text-white">
+                    {t("quotes")}
                   </h2>
                 </div>
 
@@ -629,11 +623,11 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                           className="
               relative overflow-hidden bg-black
 
-              h-[300px]
+              h-75
 
-              sm:h-[260px]
-              sm:w-[170px]
-              sm:min-w-[170px]
+              sm:h-65
+              sm:w-42.5
+              sm:min-w-42.5
             "
                         >
                           <img
@@ -650,7 +644,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
 
                         <div
                           className="
-              flex min-h-[260px] flex-1 flex-col
+              flex min-h-65 flex-1 flex-col
               justify-between
               p-5
             "
@@ -662,13 +656,13 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
       line-clamp-5
     "
                             >
-                              “{rec.text}”
+                              “{t(`testimonials.${rec.id}.text`)}”
                             </p>
 
                             <div
                               className="
       absolute left-0 top-0 z-30
-      h-[220px] w-[115%]
+      h-55 w-[115%]
       translate-y-2
       overflow-y-hidden
 
@@ -692,7 +686,7 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                               </div>
 
                               <p className="text-sm leading-relaxed text-secondary">
-                                “{rec.text}”
+                                “{t(`testimonials.${rec.id}.text`)}”
                               </p>
                             </div>
                           </div>
@@ -702,7 +696,12 @@ const JourneyCVOverlay = ({ open, setOpen }: JourneyCVOverlayProps) => {
                               {rec.name}
                             </h4>
 
-                            <p className="text-xs text-green">{rec.role}</p>
+                            <p className="text-xs text-green">
+                              {t(`testimonials.${rec.id}.role`)}
+                            </p>
+                            <p className="mt-1 text-xs text-secondary">
+                              {t(rec.country)}
+                            </p>
                           </div>
                         </div>
                       </div>
